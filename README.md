@@ -20,6 +20,7 @@
  🧾 **Certificate**: [Certificates & Resume](https://drive.google.com/drive/folders/1X9Tmn5R1UazwWDHB-0QmLNks7BF4stej?usp=sharing)  
  💼 **LinkedIn**: [linkedin.com/in/niveditha-bp-42a665284](https://www.linkedin.com/in/niveditha-bp-42a665284/)  
  💌 **Email**: [nivedithanbp@gmail.com](mailto:nivedithanbp@gmail.com)  
+ 🌐 **Portfolio**: [niveditha-portfolio](https://niveditha-portfolio.nivedithanbp.workers.dev/)  
 
 
 
